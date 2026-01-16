@@ -1,0 +1,11 @@
+﻿  Project Bank.cpp
+E:\My Works\الكورس الثامن\Project BankExtension\Project Bank\Project Bank.cpp(56,22): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+E:\My Works\الكورس الثامن\Project BankExtension\Project Bank\Project Bank.cpp(512,10): warning C4129: 'P': unrecognized character escape sequence
+E:\My Works\الكورس الثامن\Project BankExtension\Project Bank\Project Bank.cpp(653,20): warning C4244: '+=': conversion from 'double' to 'int', possible loss of data
+E:\My Works\الكورس الثامن\Project BankExtension\Project Bank\Project Bank.cpp(715,10): warning C4129: 'T': unrecognized character escape sequence
+E:\My Works\الكورس الثامن\Project BankExtension\Project Bank\Project Bank.cpp(163,1): warning C4715: 'CheckAccessPerMissions': not all control paths return a value
+E:\My Works\الكورس الثامن\Project BankExtension\Project Bank\Project Bank.cpp(345,1): warning C4715: 'MarkClientToDeleteItByACountNumber': not all control paths return a value
+E:\My Works\الكورس الثامن\Project BankExtension\Project Bank\Project Bank.cpp(458,1): warning C4715: 'UpDateClientInfoByACountNumber': not all control paths return a value
+E:\My Works\الكورس الثامن\Project BankExtension\Project Bank\Project Bank.cpp(1184,1): warning C4715: 'DeleteUserFromFile': not all control paths return a value
+E:\My Works\الكورس الثامن\Project BankExtension\Project Bank\Project Bank.cpp(1251,1): warning C4715: 'UpDateUserDateByUserName': not all control paths return a value
+  Project Bank.vcxproj -> E:\My Works\الكورس الثامن\Project BankExtension\x64\Debug\Project Bank.exe
